@@ -1,0 +1,2 @@
+# n8n-Route-supplier-risk-alerts-from-Gmail-to-Slack-with-Gemini-and-Google-Sheets
+AI-powered n8n supplier email monitoring workflow that analyzes Gmail messages with Google Gemini, detects sentiment and relationship risk, generates engagement strategies, sends Slack alerts, and logs insights to Google Sheets. Automate supplier communication, vendor risk management, sentiment analysis, and AI email workflows.
